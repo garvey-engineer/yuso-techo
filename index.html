@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>郵送手帳｜サポート</title>
+<style>
+*{box-sizing:border-box}
+body{background:#faf9f6;color:#21364b;margin:0;font:16px/1.85 -apple-system,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere;line-break:strict}
+header,main,footer{max-width:46rem;padding:1.25rem;margin:auto}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1.1rem}
+header,details{border-bottom:1px solid #d6dfe1}
+a{color:#265775;text-underline-offset:.24em}
+a:focus-visible,summary:focus-visible{outline:3px solid #b33220;outline-offset:3px}
+header a{display:inline-block;text-decoration:none;padding:.45rem 0}
+.brand{margin-right:auto;color:#1b344b;font-size:1.24rem;font-weight:bold;letter-spacing:.08em}
+.brand span{display:inline-grid;place-items:center;width:1.8em;height:1.8em;color:#bd3624;border:1.5px solid;border-radius:50%;margin-right:.5rem;letter-spacing:0}
+nav{font-size:.92rem}
+[aria-current],a:hover,summary:hover{color:#ad3425;text-decoration:underline}
+h1{font-size:clamp(1.25rem,5.5vw,2rem);line-height:1.5;margin:1.2rem 0 .8rem;letter-spacing:.04em}
+h2{font-size:1.14rem;line-height:1.55;margin:2.4rem 0 .7rem;padding-left:.8rem;border-left:3px solid #c43a26}
+p{margin:.6rem 0}
+.jump{display:inline-block;margin:.15rem 0 1.6rem}
+details:first-of-type{border-top:1px solid #d6dfe1}
+summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-weight:600;list-style:none;padding:1.15rem 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";border-right:2px solid #b83221;border-bottom:2px solid #b83221;width:.48em;height:.48em;transform:rotate(45deg);flex:none;margin-right:.5rem}
+details[open] summary::after{transform:rotate(225deg)}
+details p{margin:0 0 1rem;color:#344e60}
+#contact{background:#edf3f4;border-radius:.8rem;margin-top:2.4rem;padding:clamp(1rem,4vw,1.65rem)}
+#contact h2{margin-top:0}
+.field{margin:.3rem 0}
+aside{background:#ffede3;color:#912619;padding:1rem;border-radius:.5rem}
+footer{font-size:.92rem;padding-bottom:3rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://garvey-engineer.github.io/yuso-techo/"><span aria-hidden="true">〒</span>郵送手帳</a><nav aria-label="メニュー"><a href="https://garvey-engineer.github.io/yuso-techo/" aria-current="page">サポート</a><a href="https://garvey-engineer.github.io/yuso-techo/privacy.html">プライバシー</a></nav></header>
+<main><h1>サポート</h1>
+<p>封筒やはがきの宛名印刷、名簿の取り込み、機種変更など、よくあるご質問をまとめました。</p>
+<a class="jump" href="#contact">お問い合わせ先へ ↓</a>
+<details><summary>まずは見本で試したい</summary><p>ホームの「見本で試す」で架空の宛名を開き、「印刷・PDF」から仕上がりをご確認ください。最初は普通紙に試し刷りし、実際の用紙と重ねて位置を確認してください。</p></details>
+<details><summary>表示言語を変更したい</summary><p>ホームの歯車から「表示言語」を開き、日本語、英語、中国語（簡体字・繁体字）のいずれかを選びます。「端末に合わせる」で端末の言語設定に戻せます。選択はこの端末にのみ保存され、バックアップを復元しても変わりません。</p><p>日本国内の郵送用です。表示言語を変えても、宛名、敬称、送付状の文面は翻訳されません。用紙と料金は日本国内向けのままです。</p></details>
+<details><summary>読み取りがうまくいきません</summary><p>宛先の編集画面で「宛名情報」の各欄を直接書き換えられます。画像は必要な部分に絞って読み直せます。郵便番号を7桁入力すると住所の候補が表示されます。候補を選び、番地や建物名をご確認ください。候補がない場合は住所を直接入力してください。</p></details>
+<details><summary>よく使う差出人を登録したい</summary><p>住所録で「差出人として使う」をオンにして保存します。登録した差出人を開き「いつもの差出人に設定」を選ぶと、新しい封筒やはがきに自動入力できます。差出人は作成画面から外すこともできます。</p></details>
+<details><summary>印刷位置がずれます</summary><p>プリンタ側とアプリ側で用紙のサイズや方向を合わせ、拡大・縮小を避けてください。用紙全体のずれは「印刷位置の補正」、一部のずれは「位置・書体を調整」で調整します。封筒を選べない場合は、PDFを保存するかA4に宛名を配置して切り取ってください。</p></details>
+<details><summary>住所録をCSVで書き出したい</summary><p>「住所録」で宛先を絞り込み、「CSV書き出し」を選びます。差出人と送付停止の宛先は含まれません。CSVは暗号化されません。別の住所や送付履歴も移す場合は、パスワード付きのバックアップをご利用ください。</p></details>
+<details><summary>新しい端末にデータを移したい</summary><p>端末間の自動同期はありません。機種変更前に「ツール」の「バックアップ・復元」でバックアップを作成し、新しい端末からも開ける場所に保存してください。パスワードの再発行はできません。復元すると新しい端末で作成した記録は置き換わります。復元先のデータも必要に応じて先に保存してください。</p></details>
+<details><summary>配達状況は更新されますか</summary><p>配送会社への自動照会は行いません。追跡番号は控えとして保存し、発送、受取、完了を手動で記録します。確認日の変更で、相手に伝えた返送期限が変わることはありません。</p></details>
+<details><summary>購入したProを復元したい</summary><p>購入時と同じApple Accountでサインインし、インターネットに接続して「設定」の「郵送手帳 Pro」から購入を復元してください。購入の復元で住所録や郵送記録は戻りません。</p></details>
+<section id="contact"><h2>お問い合わせ</h2><p>操作の手順、iOSまたはiPadOSのバージョン、表示されたメッセージをお知らせください。印刷についてはプリンタの機種名と用紙の種類もお書き添えください。</p><p>宛先の氏名・住所、追跡番号、領収書、名簿、バックアップファイルなどは送らないでください。</p><p class="field">運営者　Garvey</p><p class="field">サポート窓口　<a href="mailto:garvey.engineer@outlook.com">garvey.engineer@outlook.com</a></p></section></main>
+<footer><a href="https://garvey-engineer.github.io/yuso-techo/">サポート</a><a href="https://garvey-engineer.github.io/yuso-techo/privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
