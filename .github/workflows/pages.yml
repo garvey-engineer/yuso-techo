@@ -22,7 +22,7 @@ jobs:
       - name: Check and stage public pages only
         run: |
           mkdir _site
-          for page in index.html privacy.html; do
+          for page in index.html privacy.html terms.html; do
             test -s "$page"
             grep -q 'href="mailto:' "$page"
             if grep -Eq '公開前に記入|確認用の下書き|__SUPPORT_EMAIL__' "$page"; then

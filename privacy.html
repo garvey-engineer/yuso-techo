@@ -17,6 +17,7 @@ header a{display:inline-block;text-decoration:none;padding:.45rem 0}
 .brand{margin-right:auto;color:#1b344b;font-size:1.24rem;font-weight:bold;letter-spacing:.08em}
 .brand span{display:inline-grid;place-items:center;width:1.8em;height:1.8em;color:#bd3624;border:1.5px solid;border-radius:50%;margin-right:.5rem;letter-spacing:0}
 nav{font-size:.92rem}
+@media(max-width:510px){header{gap:0;padding-block:.75rem .4rem}nav{width:100%}}
 [aria-current],a:hover,summary:hover{color:#ad3425;text-decoration:underline}
 h1{font-size:clamp(1.25rem,5.5vw,2rem);line-height:1.5;margin:1.2rem 0 .8rem;letter-spacing:.04em}
 h2{font-size:1.14rem;line-height:1.55;margin:2.4rem 0 .7rem;padding-left:.8rem;border-left:3px solid #c43a26}
@@ -36,7 +37,7 @@ footer{font-size:.92rem;padding-bottom:3rem}
 </style>
 </head>
 <body>
-<header><a class="brand" href="https://garvey-engineer.github.io/yuso-techo/"><span aria-hidden="true">〒</span>郵送手帳</a><nav aria-label="メニュー"><a href="https://garvey-engineer.github.io/yuso-techo/">サポート</a><a href="https://garvey-engineer.github.io/yuso-techo/privacy.html" aria-current="page">プライバシー</a></nav></header>
+<header><a class="brand" href="https://garvey-engineer.github.io/yuso-techo/"><span aria-hidden="true">〒</span>郵送手帳</a><nav aria-label="メニュー"><a href="https://garvey-engineer.github.io/yuso-techo/">サポート</a><a href="https://garvey-engineer.github.io/yuso-techo/terms.html">利用規約</a><a href="https://garvey-engineer.github.io/yuso-techo/privacy.html" aria-current="page">プライバシー</a></nav></header>
 <main><h1>プライバシーポリシー</h1>
 <p>郵送手帳は、宛名の読み取りや郵便番号の検索、書類の作成を端末内で行います。住所録や郵送記録を開発者のサーバーに送信する機能はありません。</p>
 <section><h2>アプリ内で扱う情報</h2><p>入力した氏名、会社名、住所、電話番号、差出人の情報や、選択した名簿・書類を、宛名や送付状の作成と印刷に使います。郵送記録、追跡番号、期限、支出、領収書、各種設定は、記録の管理、端末内での通知、バックアップと復元に使います。</p><p>アプリへの会員登録は不要です。広告の配信、利用状況の分析、他社のアプリやウェブサイトをまたぐ追跡、配送状況の自動照会は行いません。</p></section>
@@ -44,7 +45,7 @@ footer{font-size:.92rem;padding-bottom:3rem}
 <section><h2>購入・印刷・外部への書き出し</h2><p>Proの購入と復元はAppleが処理します。アプリはAppleのStoreKitを通じて購入の有無を確認します。</p><p>写真・連絡先・ファイルの取得、印刷、共有、クリップボードへのコピー、PDFや名簿の書き出しの際は、利用者の操作や端末の設定に応じて、選んだ機器やサービスに情報が渡る場合があります。共有先や保存先をご確認ください。</p></section>
 <section><h2>保存と削除</h2><p>保存した宛先、郵送記録、領収書の写真などは、削除するまで端末内に残ります。住所録から宛先を削除しても、過去の下書き、名簿、郵送記録に同じ情報が残る場合があります。必要に応じて個別に削除するか、アプリの設定で「このアプリのデータをすべて削除」を選んでください。</p><p>書き出したPDF、CSV、バックアップは保存先で別途削除してください。購入履歴はAppleが管理します。端末間の自動同期はありません。表示言語の設定はバックアップに含まれません。</p></section>
 <section><h2>このウェブサイトについて</h2><p>サポートページと本ポリシーはGitHub Pagesで公開しています。アクセス時には、セキュリティのためにGitHubがIPアドレスを記録・保存します。このサイトに独自のアクセス解析や広告は設置していません。アプリからページを開く際に、宛名や郵送記録が送信されることはありません。</p><p><a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する声明</a></p></section>
-<section id="contact"><h2>お問い合わせ</h2><p>メールでのお問い合わせには、回答や不具合の調査のために、メールアドレス、本文、添付ファイルを利用します。メールの送受信にはメールサービスを利用し、対応や法令上必要な期間に限り、やり取りを保管します。お問い合わせ履歴の確認や削除のご希望も、下記の窓口で承ります。</p><p>宛先の氏名・住所、追跡番号、領収書、名簿、バックアップファイルなどは送らないでください。</p><p class="field">運営者　Garvey</p><p class="field">サポート窓口　<a href="mailto:garvey.engineer@outlook.com">garvey.engineer@outlook.com</a></p><p class="field">適用開始日　<time datetime="2026-12-26">2026年12月26日</time></p></section></main>
-<footer><a href="https://garvey-engineer.github.io/yuso-techo/">サポート</a><a href="https://garvey-engineer.github.io/yuso-techo/privacy.html">プライバシーポリシー</a></footer>
+<section id="contact"><h2>お問い合わせ</h2><p>お問い合わせへの回答、不具合の調査、必要な本人確認のために、メールアドレス、本文、添付ファイルを利用します。メールの送受信にはメールサービスを利用し、対応や法令上必要な期間に限ってやり取りを保管します。</p><p>お問い合わせ履歴の開示・訂正・利用停止・削除のご請求、苦情、運営者の氏名・住所や安全管理措置など法令に基づく公表事項の照会は、下記の窓口にご連絡ください。必要に応じてご本人であることを確認し、適用法令に従って対応します。開発者は端末内の住所録や郵送記録を閲覧・削除できません。</p><p>宛先の氏名・住所、追跡番号、領収書、名簿、バックアップファイルなどは送らないでください。</p><p class="field">運営者　Garvey</p><p class="field">サポート窓口　<a href="mailto:garvey.engineer@outlook.com">garvey.engineer@outlook.com</a></p><p class="field">適用開始日　<time datetime="2026-12-26">2026年12月26日</time></p></section></main>
+<footer><a href="https://garvey-engineer.github.io/yuso-techo/">サポート</a><a href="https://garvey-engineer.github.io/yuso-techo/terms.html">利用規約</a><a href="https://garvey-engineer.github.io/yuso-techo/privacy.html">プライバシーポリシー</a></footer>
 </body>
 </html>
