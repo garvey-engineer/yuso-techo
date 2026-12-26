@@ -1,0 +1,48 @@
+name: Publish Yuso Techo website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check and stage public pages only
+        run: |
+          mkdir _site
+          for page in index.html privacy.html; do
+            test -s "$page"
+            grep -q 'href="mailto:' "$page"
+            if grep -Eq '公開前に記入|確認用の下書き|__SUPPORT_EMAIL__' "$page"; then
+              echo "Draft content found in $page"
+              exit 1
+            fi
+            cp "$page" _site/
+          done
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
